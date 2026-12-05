@@ -24,7 +24,7 @@
 
 #### 📌 作品
 
-- **[不給答案之書](https://github.com/Vayne-1019/math-demo)**：引導學生自己想通題目的 AI 家教網站，計畫提供家教學生使用。（[展示站](https://math-demo-showcase.onrender.com/)）
+- **[不給答案之書](https://github.com/Vayne-1019/math-demo)**：引導學生自己想通題目的 AI 家教網站，家教學生使用中。（[展示站](https://math-demo-showcase.onrender.com/)）
 - **[智取櫃營運中樞](https://github.com/Vayne-1019/locker-ops-n8n)**：用 n8n 設計的營運自動化流程，一般問題自動回覆、重要決策人工覆核。（模擬資料・未上線）
 
 #### View More
